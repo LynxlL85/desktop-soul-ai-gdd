@@ -1,4 +1,4 @@
-# Desktop Soul — Game Design Document (GDD)
+# Desktop Soul AI — Game Design Document (GDD)
 
 ![Status](https://img.shields.io/badge/Status-Concept%20%26%20Design-blue)
 ![Genre](https://img.shields.io/badge/Genre-AI%20Companion%20%7C%20Dating%20Sim-ff69b4)
@@ -110,3 +110,5 @@ Multi-layer input filters block NSFW/sexual content, hate speech/racism, and dan
    * Real-world calendar-synced outfits (*Spring/Sakura, Summer, Autumn/Halloween, Winter*) and new virtual world packs that trigger unique outfit-aware dialogue when equipped.
 
 ---
+
+**Project Title:** Desktop Soul AI
