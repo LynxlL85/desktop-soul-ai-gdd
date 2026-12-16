@@ -1,11 +1,12 @@
-# Desktop Soul AI — Game Design Document (GDD)
+# Desktop Soul AI — Concept & Game Design Document (GDD)
 
-![Status](https://img.shields.io/badge/Status-Concept%20%26%20Design-blue)
+![Status](https://img.shields.io/badge/Status-Concept%20Proposal-blue)
 ![Genre](https://img.shields.io/badge/Genre-AI%20Companion%20%7C%20Dating%20Sim-ff69b4)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20VR-lightgrey)
 ![Architecture](https://img.shields.io/badge/AI%20Engine-Hybrid%20(Local%20%2B%20Cloud)-success)
 
-**Project Title:** Desktop Soul  
+**Project Title:** Desktop Soul AI  
+**Document Type:** Concept Proposal & Game Design Document  
 **Genre:** AI Desktop & VR Companion / Interactive Dating Simulation  
 **Target Platforms:** PC (Windows, Linux) & VR Headsets  
 **Document Version:** 1.0 (2026)  
@@ -105,10 +106,17 @@ Multi-layer input filters block NSFW/sexual content, hate speech/racism, and dan
    * Users opting for cloud intelligence top up in-app tokens based on model tier usage, ensuring sustainable server API economics without mandatory monthly subscriptions.
 3. **Premium Character Store & Ethical Voice Actor (VA) Royalties:**
    * Periodic releases of premium characters featuring distinct archetypes, bespoke mocap animations, and official AI voice models trained from human Voice Actors.
-   * **Transparent VA Contracts:** Voice Actors choose between a **1x Upfront Buyout** or **Perpetual Revenue Sharing (1%–3% royalty per character sale)** protected by sandboxed, encrypted voice synthesis inside the client.
+  * **Transparent VA Contracts:** Voice Actors choose between a **1x Upfront Buyout** or **Perpetual Revenue Sharing (1%–3% royalty per character sale)** protected by sandboxed, encrypted voice synthesis inside the client.
 4. **Seasonal Cosmetics & World DLC (Optional):**
    * Real-world calendar-synced outfits (*Spring/Sakura, Summer, Autumn/Halloween, Winter*) and new virtual world packs that trigger unique outfit-aware dialogue when equipped.
 
 ---
 
 **Project Title:** Desktop Soul AI
+
+---
+
+## Author's Note & Attribution
+
+* **Original Concept & Game Design:** Created by **LynxlL85** (Desktop Soul AI core concept, character archetypes, reverse-affinity emotional state logic, healthy companion boundaries, and ethical Voice Actor royalty model).
+* **Technical Architecture & Documentation:** Structured with AI assistance using standard industry open-source frameworks and protocols (Godot, VRM, Ollama, Whisper, JSON) as conceptual implementation references.
