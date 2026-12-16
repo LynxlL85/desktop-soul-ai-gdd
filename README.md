@@ -110,10 +110,3 @@ Multi-layer input filters block NSFW/sexual content, hate speech/racism, and dan
    * Real-world calendar-synced outfits (*Spring/Sakura, Summer, Autumn/Halloween, Winter*) and new virtual world packs that trigger unique outfit-aware dialogue when equipped.
 
 ---
-
-## 6. MVP Development Roadmap
-
-* **Phase 1 (Weeks 1–2):** Build 1 base `.vrm` character, implement transparent `always-on-top` window rendering in Godot 4, and add cursor drag-and-drop physics.
-* **Phase 2 (Weeks 3–4):** Connect local (Ollama) and cloud (Gemini API) brains using the structured JSON Emotion Pipeline and facial blendshapes.
-* **Phase 3 (Week 5):** Add 1 prototype 3D *World Mode* room with seamless transition back to *Desktop Mode*.
-* **Phase 4 (Week 6):** Integrate multilingual TTS, audio-driven lip-sync, and progressive moderation guardrails.
