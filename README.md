@@ -8,7 +8,7 @@
 **Project Title:** Desktop Soul AI  
 **Document Type:** Concept Proposal & Game Design Document  
 **Genre:** AI Desktop & VR Companion / Interactive Dating Simulation  
-**Target Platforms:** PC (Windows, Linux) & VR Headsets  
+**Target Platforms:** PC (Windows, Linux) with PCVR Support (OpenXR / SteamVR)
 **Document Version:** 1.0 (2026)  
 
 ---
@@ -27,8 +27,8 @@ Unlike traditional text-based AI assistants confined to a static chat window, ch
 1. **Desktop Mode (Transparent Overlay):**
    * Runs lightweight in the background as a borderless, transparent `always-on-top` window.
    * Characters roam freely across the taskbar, sit on active application edges, nap when the PC is idle, and react physically to cursor interactions (`drag-and-drop`, clicks, and headpats).
-2. **World Mode (3D & VR Support):**
-   * Full 3D interactive environments (supporting standard monitors and 1:1 scale VR headsets) featuring diverse themes such as a cozy apartment, rainy night café, cherry blossom park, and space station.
+2. **World Mode (3D Desktop & PCVR Support):**
+    * Full 3D interactive environments (supporting standard monitors and optional **PCVR / PC-tethered VR via OpenXR & SteamVR**, powered entirely by the host PC) featuring diverse themes such as a cozy apartment, rainy night café, cherry blossom park, and space station.
    * **Seamless State Continuity:** Conversation memory, emotional parameters, and active outfits persist smoothly when transitioning between *World Mode* and *Desktop Mode*.
 
 ### B. Multimodal Awareness
